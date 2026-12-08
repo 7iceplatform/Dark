@@ -4,9 +4,9 @@
     "tag": "DSD",
     "name": "DarkSyndicate",
     "server": 390,
-    "power": 940542073,
+    "power": 823703471,
     "level": 7,
-    "members": 36,
+    "members": 34,
     "disbanded": null,
     "asOf": 1796688000,
     "roster": [
@@ -14,20 +14,20 @@
         "id": "427408646534",
         "name": "RAYN⁷",
         "rank": 3,
-        "power": 95369477,
+        "power": 95418667,
         "kills": 1623231,
         "castle": 30,
-        "activity": 130,
+        "activity": 235,
         "joined": null
       },
       {
         "id": "431507849606",
         "name": "ThisMitchThing",
         "rank": 3,
-        "power": 47443100,
+        "power": 48041067,
         "kills": 346131,
         "castle": 22,
-        "activity": 215,
+        "activity": 435,
         "joined": null
       },
       {
@@ -54,80 +54,60 @@
         "id": "430351253894",
         "name": "AlwaysGiveUp",
         "rank": 3,
-        "power": 36391394,
-        "kills": 40056,
+        "power": 36651457,
+        "kills": 40109,
         "castle": 24,
-        "activity": 180,
+        "activity": 335,
         "joined": null
       },
       {
         "id": "428637159814",
         "name": "Моренка",
         "rank": 3,
-        "power": 34860659,
+        "power": 35118263,
         "kills": 9394,
         "castle": 23,
-        "activity": 175,
+        "activity": 355,
         "joined": null
       },
       {
         "id": "428616622470",
         "name": "Man-o-war",
         "rank": 4,
-        "power": 34584533,
+        "power": 34612367,
         "kills": 99722,
         "castle": 25,
-        "activity": 175,
-        "joined": null
-      },
-      {
-        "id": "427849064838",
-        "name": "Killer13",
-        "rank": 1,
-        "power": 33104105,
-        "kills": 85573,
-        "castle": 22,
-        "activity": null,
+        "activity": 250,
         "joined": null
       },
       {
         "id": "429209575814",
         "name": "HUSEINS",
         "rank": 3,
-        "power": 32787736,
+        "power": 33174072,
         "kills": 17130,
         "castle": 20,
-        "activity": 170,
+        "activity": 325,
         "joined": null
       },
       {
         "id": "428838379910",
         "name": "D0MINIK19",
         "rank": 3,
-        "power": 31144982,
+        "power": 31601614,
         "kills": 12671,
         "castle": 23,
-        "activity": 85,
+        "activity": 185,
         "joined": null
       },
       {
         "id": "429357425030",
         "name": "Borodyanka",
         "rank": 3,
-        "power": 29148617,
+        "power": 30570456,
         "kills": 28610,
         "castle": 21,
-        "activity": 95,
-        "joined": null
-      },
-      {
-        "id": "429187637638",
-        "name": "sopel99",
-        "rank": 3,
-        "power": 28559347,
-        "kills": 15915,
-        "castle": 23,
-        "activity": null,
+        "activity": 220,
         "joined": null
       },
       {
@@ -137,17 +117,17 @@
         "power": 28416808,
         "kills": 18228,
         "castle": 23,
-        "activity": 165,
+        "activity": 320,
         "joined": null
       },
       {
         "id": "427349025158",
         "name": "КимЗдохЧа",
         "rank": 1,
-        "power": 26552693,
+        "power": 26559883,
         "kills": 28025,
         "castle": 21,
-        "activity": 160,
+        "activity": 260,
         "joined": null
       },
       {
@@ -164,10 +144,20 @@
         "id": "429393396102",
         "name": "Монтерей",
         "rank": 3,
-        "power": 24767966,
+        "power": 25091345,
         "kills": 31009,
         "castle": 23,
-        "activity": 140,
+        "activity": 290,
+        "joined": null
+      },
+      {
+        "id": "431074009478",
+        "name": "ЧёрныйВ0рон",
+        "rank": 3,
+        "power": 24063110,
+        "kills": 25493,
+        "castle": 23,
+        "activity": 250,
         "joined": null
       },
       {
@@ -181,16 +171,6 @@
         "joined": null
       },
       {
-        "id": "431074009478",
-        "name": "ЧёрныйВ0рон",
-        "rank": 3,
-        "power": 23372661,
-        "kills": 25493,
-        "castle": 23,
-        "activity": 170,
-        "joined": null
-      },
-      {
         "id": "428579938694",
         "name": "Derikan",
         "rank": 3,
@@ -201,22 +181,22 @@
         "joined": null
       },
       {
+        "id": "430153154950",
+        "name": "Лорeлин",
+        "rank": 3,
+        "power": 21503688,
+        "kills": 661,
+        "castle": 22,
+        "activity": 325,
+        "joined": null
+      },
+      {
         "id": "429957390726",
         "name": "кааааа",
         "rank": 3,
         "power": 21360337,
         "kills": 231686,
         "castle": 23,
-        "activity": null,
-        "joined": null
-      },
-      {
-        "id": "430457512326",
-        "name": "Veuve-Noire",
-        "rank": 3,
-        "power": 21304273,
-        "kills": 115973,
-        "castle": 24,
         "activity": null,
         "joined": null
       },
@@ -231,43 +211,13 @@
         "joined": null
       },
       {
-        "id": "427414135174",
-        "name": "Нигериец",
-        "rank": 3,
-        "power": 20747815,
-        "kills": 6593,
-        "castle": 20,
-        "activity": 175,
-        "joined": null
-      },
-      {
         "id": "428384420230",
         "name": "RuneWeaver",
         "rank": 1,
-        "power": 20562597,
+        "power": 20466244,
         "kills": 395843,
         "castle": 25,
         "activity": null,
-        "joined": null
-      },
-      {
-        "id": "431078965638",
-        "name": "Crazy-Evil",
-        "rank": 3,
-        "power": 20041188,
-        "kills": 6788,
-        "castle": 21,
-        "activity": 205,
-        "joined": null
-      },
-      {
-        "id": "430153154950",
-        "name": "Лорeлин",
-        "rank": 3,
-        "power": 19686616,
-        "kills": 661,
-        "castle": 22,
-        "activity": 175,
         "joined": null
       },
       {
@@ -284,10 +234,20 @@
         "id": "429379068294",
         "name": "Deafad84",
         "rank": 3,
-        "power": 18493278,
+        "power": 18577410,
         "kills": 10462,
         "castle": 21,
-        "activity": 135,
+        "activity": 190,
+        "joined": null
+      },
+      {
+        "id": "427587846534",
+        "name": "Circlet",
+        "rank": 3,
+        "power": 18560617,
+        "kills": 62848,
+        "castle": 24,
+        "activity": null,
         "joined": null
       },
       {
@@ -301,32 +261,22 @@
         "joined": null
       },
       {
-        "id": "427587846534",
-        "name": "Circlet",
+        "id": "438278128006",
+        "name": "idaril",
         "rank": 3,
-        "power": 17437904,
-        "kills": 62848,
-        "castle": 24,
-        "activity": null,
+        "power": 16138209,
+        "kills": 2725,
+        "castle": 22,
+        "activity": 140,
         "joined": null
       },
       {
         "id": "427613569414",
         "name": "Impostоr",
         "rank": 3,
-        "power": 16466947,
+        "power": 16010843,
         "kills": 93815,
         "castle": 23,
-        "activity": null,
-        "joined": null
-      },
-      {
-        "id": "438278128006",
-        "name": "idaril",
-        "rank": 3,
-        "power": 16165595,
-        "kills": 2725,
-        "castle": 21,
         "activity": null,
         "joined": null
       },
@@ -364,10 +314,6 @@
   },
   "tracker": null,
   "history": [
-    {
-      "time": "2026-11-07T16:26:00.232Z",
-      "power": 2056431959
-    },
     {
       "time": "2026-11-07T20:24:39.703Z",
       "power": 2017871823
@@ -747,6 +693,10 @@
     {
       "time": "2026-12-08T10:17:17.058Z",
       "power": 940542073
+    },
+    {
+      "time": "2026-12-08T22:00:11.897Z",
+      "power": 823703471
     }
   ]
 }
